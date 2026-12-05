@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmic Explorer | Space Exploration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050816;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(5,8,22,0.9);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #61d9ff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #61d9ff;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 10% 60px;
+    background:
+    linear-gradient(90deg, rgba(5,8,22,.95), rgba(5,8,22,.35)),
+    url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1800')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #61d9ff;
+}
+
+.hero p {
+    color: #c4c9dc;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #35bdf2;
+    color: #050816;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* SECTIONS */
+section {
+    padding: 90px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a8b0ca;
+    margin-bottom: 50px;
+}
+
+/* PLANETS */
+.planet-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.planet-card {
+    background: #111a35;
+    border: 1px solid #27365c;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.planet-card:hover {
+    transform: translateY(-10px);
+    border-color: #61d9ff;
+}
+
+.planet-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.planet-card div {
+    padding: 22px;
+}
+
+.planet-card h3 {
+    color: #61d9ff;
+    margin-bottom: 10px;
+}
+
+.planet-card p {
+    color: #b7bfd3;
+    line-height: 1.6;
+}
+
+/* MISSIONS */
+.missions {
+    background: #0b1128;
+}
+
+.mission-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+    border-left: 4px solid #61d9ff;
+    background: #111a35;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.mission-box h3 {
+    margin-bottom: 10px;
+    color: #61d9ff;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.about p {
+    color: #b7bfd3;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #030611;
+    color: #8791ad;
+}
+
+/* MOBILE */
+@media(max-width: 650px) {
+    nav {
+        padding: 18px 5%;
+    }
+
+    nav ul {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .hero {
+        padding-left: 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">🚀 COSMIC EXPLORER</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#planets">Planets</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="hero" id="home">
+    <div class="hero-content">
+        <h1>Explore The <span>Infinite</span> Universe</h1>
+        <p>
+            Discover mysterious planets, explore distant galaxies,
+            and travel beyond the boundaries of our imagination.
+            The universe is waiting for you!
+        </p>
+        <a href="#planets" class="btn">Start Exploring →</a>
+    </div>
+</header>
+
+<!-- PLANETS SECTION -->
+<section id="planets">
+    <h2 class="section-title">Explore The Planets</h2>
+    <p class="subtitle">Discover the wonders of our solar system.</p>
+
+    <div class="planet-container">
+
+        <div class="planet-card">
+            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=600" alt="Mars">
+            <div>
+                <h3>Mars</h3>
+                <p>The Red Planet is a fascinating world with
+                giant volcanoes and evidence of ancient water.</p>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=600" alt="Earth">
+            <div>
+                <h3>Earth</h3>
+                <p>Our home planet, filled with oceans, forests,
+                wildlife and millions of life forms.</p>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=600" alt="Jupiter">
+            <div>
+                <h3>Jupiter</h3>
+                <p>The largest planet in our solar system,
+                famous for its Great Red Spot.</p>
+            </div>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=600" alt="Saturn">
+            <div>
+                <h3>Saturn</h3>
+                <p>A gas giant known for its spectacular
+                rings made of ice and rocky particles.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MISSIONS SECTION -->
+<section class="missions" id="missions">
+    <h2 class="section-title">Famous Space Missions</h2>
+    <p class="subtitle">Humanity's greatest journeys into space.</p>
+
+    <div class="mission-box">
+        <h3>🌕 Apollo 11</h3>
+        <p>The historic 1969 mission that first landed humans
+        on the Moon.</p>
+    </div>
+
+    <div class="mission-box">
+        <h3>🔴 Mars Perseverance</h3>
+        <p>A NASA rover exploring Mars and searching for signs
+        of ancient microbial life.</p>
+    </div>
+
+    <div class="mission-box">
+        <h3>🔭 James Webb Telescope</h3>
+        <p>A powerful space telescope studying distant galaxies,
+        stars and planetary systems.</p>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <div class="about">
+        <h2 class="section-title">About Space Exploration</h2>
+        <p>
+            Space exploration is the discovery and study of outer space
+            through satellites, telescopes, spacecraft and astronauts.
+            It helps us understand our universe, discover new worlds,
+            and develop technologies that improve life on Earth.
+            The next great adventure is waiting beyond the stars!
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>🚀 COSMIC EXPLORER</p>
+    <p>Exploring the Universe, One Discovery at a Time.</p>
+    <p>© 2026 Cosmic Explorer | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
